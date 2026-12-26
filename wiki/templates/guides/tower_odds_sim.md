@@ -35,7 +35,7 @@ The fields are to be filled out as follows:
 - **Double Hit**      - If the double hit prestige ability is available, it can be set here between 0 and 1 (0 = 0%, 1 = 100%). If this ability is not available, just leave the value at 0.
 - **Combat Style**    - The combat style loadout. Currently only attack and strength are available in this simulator.
 - **Second Chance**   - If the second chance ability (reroll missed attacks) is available, it can be enabled here.
-- **Food**            - Here the equipped food can be specified in a comma separated list as food:qty, food:qty (e.g. manta_ray:200, beef:20). You can also list food in the format heal:qty (e.g. 22:300 for 300 manta ray). This allows you to put a custom healing amount if you have hearty meals prestige.
+- **Food**            - Here the equipped food can be specified in a comma separated list as food:qty, food:qty (e.g. manta_ray:200, beef:20). You can also list food in the format heal:qty (e.g. 22:300 for 300 manta ray). This allows you to put a custom healing amount if you have constitution or hearty meals prestige. The maximum currently possible is 49 healing for deepwater ray with full constitution prestige in HP and full hearty meals prestige (including orc) in cooking.
 
 
 **Available food types are given below:**
@@ -199,6 +199,9 @@ The fields are to be filled out as follows:
 </div>
 
 <script>
+
+<!-- Note: the information for tower enemies and scaling below come from simulator/TowerScaling.kt, the list of tower enemies is also present in the custom generator function gen_guide_tower_odds_sim in pages.py, if simulator/TowerScaling.kt is updated, these may need updating -->
+
 (function() {
     const FOOD_MAP = {FOOD_MAP};
 

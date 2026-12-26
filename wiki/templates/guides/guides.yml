@@ -21,5 +21,5 @@ the_infinite_tower:
 tower_odds_sim:
   title: Tower Odds Simulator
   author: adnm9
-  last_updated: 2026-12-23
+  last_updated: 2026-12-26
   custom_generator: tower_odds_sim
